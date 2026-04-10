@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p '/c/Users/shpar/Downloads/threadhaus-final/threadhaus/src/app/\\(admin\\)/admin/products/[id]/edit')",
+      "Bash(cp '/c/Users/shpar/Downloads/threadhaus-final/threadhaus/src/app/\\(admin\\)/products/[id]/edit/page.tsx' '/c/Users/shpar/Downloads/threadhaus-final/threadhaus/src/app/\\(admin\\)/admin/products/[id]/edit/page.tsx')",
+      "Bash(npm run:*)",
+      "Bash(xargs grep:*)",
+      "Bash(xargs sed:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)"
+    ]
+  }
+}
